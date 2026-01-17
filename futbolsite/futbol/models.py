@@ -18,6 +18,7 @@ class Team(models.Model):
         decimal_places=2,
         help_text="Takımın toplam piyasa değeri"
     )
+    
     description = models.TextField(help_text="Takım hakkında genel bilgi")
     stadium = models.ForeignKey(
         Stadium,
